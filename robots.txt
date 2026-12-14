@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sivalije58.github.io/VasilijeArsenovicVD2026/sitemap.xml
